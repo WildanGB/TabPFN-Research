@@ -120,6 +120,45 @@ This allows LightGBM to reduce errors more aggressively.
 
 ---
 
+# Optuna
+
+## What It Is
+
+A hyperparameter optimization framework that automatically searches for the best machine learning model parameters.
+
+## Why It Is Useful
+
+Instead of manually testing parameter combinations, Optuna intelligently explores the search space and finds high-performing configurations.
+
+## Common LightGBM Parameters Tuned
+
+- num_leaves
+- learning_rate
+- min_child_samples
+- feature_fraction
+- bagging_fraction
+- lambda_l1
+- lambda_l2
+
+## Key Concept
+
+Trial = One model training run with a particular parameter configuration.
+
+## Benefits
+
+- Often achieves better performance than default parameters
+- More efficient than Grid Search
+- Supports pruning of poor-performing trials
+- Widely used in machine learning competitions and research
+
+## Simple Analogy
+
+LightGBM is the race car.
+
+Optuna is the engineer continuously adjusting the car's settings until it achieves its fastest lap time.
+
+---
+
 # ROC-AUC
 
 ## What It Is
