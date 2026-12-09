@@ -229,6 +229,64 @@ Examples:
 
 ---
 
+# Wilcoxon Signed-Rank Test
+
+## What It Is
+
+A non-parametric statistical test used to compare two paired sets of results.
+
+## Purpose
+
+Determine whether the performance difference between two methods is statistically significant.
+
+## Common Use in Machine Learning
+
+Comparing model performance across multiple datasets.
+
+Example:
+
+- TabPFN vs LightGBM
+- LightGBM vs XGBoost
+- XGBoost vs Logistic Regression
+
+## Why Use It?
+
+Unlike a paired t-test, it does not assume the performance differences are normally distributed.
+
+## Input
+
+Two paired score lists:
+
+LightGBM:
+[0.85, 0.91, 0.78, 0.89]
+
+TabPFN:
+[0.88, 0.90, 0.83, 0.91]
+
+## Output
+
+A p-value.
+
+### Interpretation
+
+p < 0.05
+
+Performance difference is statistically significant.
+
+p ≥ 0.05
+
+Insufficient evidence that the methods differ.
+
+## Simple Analogy
+
+Imagine two football teams play 20 matches against each other.
+
+The Wilcoxon Signed-Rank Test asks:
+
+"Did one team consistently perform better, or could the results have occurred by chance?"
+
+---
+
 # Imputation
 
 ## What It Is

@@ -1,0 +1,6 @@
+comparison,win_tie_loss_auc,mean_auc_delta,wilcoxon_p_auc,mean_logloss_delta,wilcoxon_p_logloss
+TabPFN_v2 vs LogisticRegression,39/0/1,0.0321,0.0,-0.084,0.0
+TabPFN_v2 vs XGBoost,36/0/4,0.0164,0.0,-0.0391,0.0
+TabPFN_v2 vs LightGBM,34/3/3,0.0235,1e-06,-0.0691,0.0
+TabPFN_v2 vs XGBoost_Tuned,31/1/8,0.0092,1.8e-05,-0.0197,0.0
+TabPFN_v2 vs LightGBM_Tuned,30/3/7,0.0126,7e-06,-0.0488,2e-06
